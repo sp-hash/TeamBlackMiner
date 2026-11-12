@@ -69,6 +69,32 @@ Mining works after the Spark hard fork, also on GPUs with less than 8 GB memory 
 | Coinminerz | `stratum.coinminerz.com:3346` | |
 | zpool | `meowpow.eu.mine.zpool.ca:1327` | Payout coin set with `--server-passwd c=BTC` (or `c=MEWC`, ...). |
 
+## Conflux (Octopus)
+
+Use `--algo octopus` with `--server-passwd x`.
+
+| Pool | Address | Notes |
+| ---- | ------- | ----- |
+| Binance Pool | `cfx.poolbinance.com:443` | Account name instead of wallet. |
+| F2Pool | `cfx.f2pool.com:6800` | Account name instead of wallet. |
+| HeroMiners | `de.conflux.herominers.com:1170` | |
+| Kryptex | `cfx-eu.kryptex.network:7027` | |
+| Nanopool | `cfx-eu1.nanopool.org:10500` | SSL port 10543. |
+| WoolyPooly | `pool.eu.woolypooly.com:3094` | Solo port 3095. |
+
+## Zano (ProgPowZ)
+
+| Pool | Address | Notes |
+| ---- | ------- | ----- |
+| HeroMiners | `de.zano.herominers.com:1110` | |
+| WoolyPooly | `pool.eu.woolypooly.com:3146` | |
+
+## Epic Cash (EPIC-ProgPow)
+
+| Pool | Address | Notes |
+| ---- | ------- | ----- |
+| iniaku.my.id | `id.epic.iniaku.my.id:3333` | SSL port 3334. Use the worker name suffix `-gpu`. |
+
 ## Vertcoin (Verthash)
 
 hashalot, hashcryptos, mining-dutch, miningpoolhub, miningpoolsweden, suprnova, woolypooly, zpool

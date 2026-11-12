@@ -2,7 +2,7 @@
 
 Team Black Miner (**TBM**) was created by a group of Nordic black ops in the cryptocurrency scene.
 
-TBM is a GPU miner for NVIDIA (CUDA) and AMD (OpenCL) cards with a leading position in **Pearlhash**, **Autolykos v2**, **Ethash**, **Etchash**, **EthashB3**, **Verthash**, **Kawpow**, **Firopow**, **Meowpow** and **Evrprogpow**.
+TBM is a GPU miner for NVIDIA (CUDA) and AMD (OpenCL) cards with a leading position in **Pearlhash**, **Autolykos v2**, **Ethash**, **Etchash**, **EthashB3**, **Verthash**, **Kawpow**, **Firopow**, **Meowpow**, **Evrprogpow**, **Octopus**, **ProgPowZ** and **EPIC-ProgPow**.
 
 The developer fee for all algorithms is only **0.5%**.
 
@@ -66,6 +66,9 @@ See the [How-to guide](HOW-TO.md) for more.
 | Kawpow        | Ravencoin and clones   | Nvidia, AMD | 0.5%       |
 | Meowpow       | Meowcoin               | Nvidia, AMD | 0.5%       |
 | Verthash      | Vertcoin               | Nvidia, AMD | 0.5%       |
+| Octopus       | Conflux (CFX)          | Nvidia, AMD | 0.5%       |
+| ProgPowZ      | Zano (ZANO)            | Nvidia, AMD | 0.5%       |
+| EPIC-ProgPow  | Epic Cash (EPIC)       | Nvidia, AMD | 0.5%       |
 
 ## Supported dual mining combos and developer commission
 

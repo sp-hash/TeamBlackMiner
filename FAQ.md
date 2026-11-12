@@ -26,6 +26,20 @@ Use your native NockChain address, not a wrapped NOCK token address on Base (tho
 
 Yes. Since v2.40 the miner supports Firopow after the Spark hard fork on NVIDIA and AMD, also on GPUs with less than 8 GB memory. Use `--algo firopow` or one of the scripts in the `FIROPOW` folder in [Launchscripts](Launchscripts).
 
+## Can I mine Conflux, Zano or Epic Cash?
+
+Yes. Since v2.46 the miner supports these on NVIDIA and AMD:
+
+| Coin | `--algo` |
+| ---- | -------- |
+| Conflux (CFX), Octopus | `octopus` |
+| Zano (ZANO), ProgPowZ | `progpowz` |
+| Epic Cash (EPIC), EPIC-ProgPow | `epicpow` |
+
+```bat
+TBMiner --algo octopus --hostname <pool> --port <port> --wallet <your_cfx_address> --worker-name rig1
+```
+
 ## Which pool should I use?
 
 Any pool for the coin works: pools that are not preconfigured are detected automatically. See [Supported pools](POOLS.md) for pools that have been tested.

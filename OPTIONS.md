@@ -124,5 +124,8 @@ Values for `--algo`:
 | `firopow` | Firo |
 | `evrprogpow` | Evrmore |
 | `meowpow` | Meowcoin |
+| `octopus` | Conflux (CFX) |
+| `progpowz` | Zano (ZANO) |
+| `epicpow` | Epic Cash (EPIC), EPIC-ProgPow |
 
 Dual mining: `eth+vtc`, `etc+vtc`, `ethb3+vtc`, `eth+rvn`, `etc+rvn`, `ethb3+rvn`, `eth+firo`, `etc+firo`, `ethb3+firo`, `eth+evr`, `etc+evr`, `ethb3+evr`, `eth+meow`, `etc+meow`, `ethb3+meow`, `eth+ethb3`, `etc+ethb3`.

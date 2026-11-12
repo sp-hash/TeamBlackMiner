@@ -5,6 +5,8 @@ It is used by profit switchers, rig monitors and other tools that need to know w
 
 Two versions are available, selected with `--api-version`: 1.3 (below) and 1.4, which also covers dual mining (see [API v1.4](#api-v14)).
 
+Since v2.46 hashrates (`total_hashrate` and the per-device `hashrate`) are reported with decimals, for example `24132474.37`. Parse them as floating point numbers. The examples below were captured with older versions and show whole numbers.
+
 # API (v1.3)
 
 ## Default values
