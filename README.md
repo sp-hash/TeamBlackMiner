@@ -1,12 +1,12 @@
 <img width="1248" height="832" alt="Team Black Miner with faster Pearlhash" src="https://github.com/user-attachments/assets/cda2c2a5-061b-473a-bbb0-d36e79a9ece2" />
 
-Team Black Miner (**TBM**) was created by a group of Nordic black ops in the cryptocurrency scene.
+Welcome to Team Black Miner (**TBM**)! We are a friendly group of Nordic experts in the cryptocurrency scene, and we built TBM to help miners get the most out of their GPUs.
 
-TBM is a GPU miner for NVIDIA (CUDA) and AMD (OpenCL) cards with a leading position in **Pearlhash**, **Autolykos v2**, **Ethash**, **Etchash**, **EthashB3**, **Verthash**, **Kawpow**, **Firopow**, **Meowpow**, **Evrprogpow**, **Octopus**, **ProgPowZ** and **EPIC-ProgPow**.
+TBM is a fast and easy-to-use GPU miner for NVIDIA (CUDA) and AMD (OpenCL) cards, with top performance on **Pearlhash**, **Autolykos v2**, **Ethash**, **Etchash**, **EthashB3**, **Verthash**, **Kawpow**, **Firopow**, **Meowpow**, **Evrprogpow**, **ProgPowZ**, **EpicPoW**, **Octopus** and **Quantus**.
 
-The developer fee for all algorithms is only **0.5%**.
+The developer fee is only **0.5%** for every algorithm, and it helps us keep improving the miner for you.
 
-Download the latest release: https://github.com/sp-hash/TeamBlackMiner/releases
+You can download the latest release here: https://github.com/sp-hash/TeamBlackMiner/releases
 
 ## Quick start (Pearl)
 
@@ -38,6 +38,7 @@ See the [How-to guide](HOW-TO.md) for more.
 * [Frequently asked questions](FAQ.md)
 * [Supported pools](POOLS.md)
 * [Mining Vertcoin](VERTCOIN.md)
+* [Mining Quantus](QUANTUS.md)
 * [Launch scripts](Launchscripts)
 
 ## Features
@@ -65,15 +66,18 @@ See the [How-to guide](HOW-TO.md) for more.
 | Firopow       | Firo and clones        | Nvidia, AMD | 0.5%       |
 | Kawpow        | Ravencoin and clones   | Nvidia, AMD | 0.5%       |
 | Meowpow       | Meowcoin               | Nvidia, AMD | 0.5%       |
-| Verthash      | Vertcoin               | Nvidia, AMD | 0.5%       |
+| ProgPowZ      | Zano                   | Nvidia, AMD | 0.5%       |
+| EpicPoW       | Epic Cash              | Nvidia, AMD | 0.5%       |
 | Octopus       | Conflux (CFX)          | Nvidia, AMD | 0.5%       |
-| ProgPowZ      | Zano (ZANO)            | Nvidia, AMD | 0.5%       |
-| EPIC-ProgPow  | Epic Cash (EPIC)       | Nvidia, AMD | 0.5%       |
+| Quantus       | Quantus (QTC)          | Nvidia, AMD | 0.5%       |
+| Verthash      | Vertcoin               | Nvidia, AMD | 0.5%       |
 
 ## Supported dual mining combos and developer commission
 
 | Combo              | `--algo`     | Platform    | Commission |
 | ------------------ | ------------ | ----------- | ---------- |
+| Pearl+Verthash     | `pearl+vtc`  | Nvidia      | 0.5%       |
+| Quantus+Verthash   | `quantus+vtc`| Nvidia, AMD | 0.5%       |
 | Pearl+NockChain    | `pearl` (merge mining, wallet `Pearl_Wallet+Nock_Wallet`) | Nvidia, AMD | 0.5% |
 | Ethash+Verthash    | `eth+vtc`    | Nvidia, AMD | 0.5%       |
 | Etchash+Verthash   | `etc+vtc`    | Nvidia, AMD | 0.5%       |
@@ -95,3 +99,7 @@ See the [How-to guide](HOW-TO.md) for more.
 
 ## For developers
 * [API](API.md)
+
+## Copyright
+
+Copyright (C) Team Black Miner - All Rights Reserved
